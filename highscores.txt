@@ -1,0 +1,5 @@
+143 36
+12345 19
+NGUYEN 17
+viet_prime 14
+triet 13
